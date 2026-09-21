@@ -1,0 +1,260 @@
+<title>Privacidad Fyra</title>
+<style>
+  :root{
+    --bg:#FAF7FC;
+    --surface:#FFFFFF;
+    --text:#2B2438;
+    --text-muted:#6E6478;
+    --border:#E6DEEC;
+    --accent:#9C3D7A;
+    --accent-soft:#F3E3EE;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1A0E23;
+      --surface:#241830;
+      --text:#F1EAF6;
+      --text-muted:#B8A9C4;
+      --border:#3A2B47;
+      --accent:#E8A6C7;
+      --accent-soft:#3A2438;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1A0E23;
+    --surface:#241830;
+    --text:#F1EAF6;
+    --text-muted:#B8A9C4;
+    --border:#3A2B47;
+    --accent:#E8A6C7;
+    --accent-soft:#3A2438;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    margin:0;
+    padding-inline:20px;
+    padding-block:48px;
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,sans-serif;
+    line-height:1.65;
+  }
+  .page{
+    max-width:680px;
+    margin:0 auto;
+  }
+  .kicker{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--accent);
+    background:var(--accent-soft);
+    padding:6px 12px;
+    border-radius:999px;
+  }
+  h1{
+    font-family:"Fraunces",Georgia,serif;
+    font-size:clamp(30px,5vw,42px);
+    font-weight:600;
+    line-height:1.15;
+    margin:20px 0 6px;
+    text-wrap:balance;
+  }
+  .meta{
+    color:var(--text-muted);
+    font-size:14px;
+    margin:0 0 8px;
+  }
+  .intro{
+    color:var(--text-muted);
+    font-size:16px;
+    margin:20px 0 40px;
+    max-width:60ch;
+  }
+  h2{
+    font-family:"Fraunces",Georgia,serif;
+    font-size:22px;
+    font-weight:600;
+    margin:44px 0 14px;
+    padding-top:20px;
+    border-top:1px solid var(--border);
+  }
+  h2:first-of-type{border-top:none;padding-top:0;}
+  h3{
+    font-size:15px;
+    font-weight:700;
+    color:var(--accent);
+    margin:22px 0 8px;
+  }
+  p{margin:0 0 14px; max-width:65ch;}
+  ul{margin:0 0 14px; padding-left:20px;}
+  li{margin-bottom:8px; max-width:60ch;}
+  a{color:var(--accent);}
+  strong{color:var(--text);}
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:18px 20px;
+    margin:18px 0;
+  }
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin:18px 0 24px;
+    font-size:14px;
+  }
+  th,td{
+    text-align:left;
+    padding:10px 12px;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  th{
+    color:var(--text-muted);
+    font-weight:600;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+  }
+  footer{
+    margin-top:56px;
+    padding-top:24px;
+    border-top:1px solid var(--border);
+    color:var(--text-muted);
+    font-size:13px;
+  }
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+
+<div class="page">
+  <span class="kicker">Fyra · Legal</span>
+  <h1>Política de Privacidad</h1>
+  <p class="meta">Última actualización: 20 de septiembre de 2026</p>
+  <p class="intro">
+    Esta política explica qué información recopila la aplicación <strong>Fyra</strong>
+    (desarrollada por App Factory), para qué la usamos y qué opciones tienes sobre tus datos.
+    Al crear una cuenta o usar la app, aceptas las prácticas descritas aquí.
+  </p>
+
+  <h2>1. Información que recopilamos</h2>
+  <p>Recopilamos la información necesaria para que la app funcione: crear tu cuenta, guardar tu progreso de lectura y, en el futuro, procesar tu suscripción.</p>
+
+  <h3>Datos de tu cuenta</h3>
+  <ul>
+    <li><strong>Nombre y correo electrónico</strong>, al registrarte con correo y contraseña o al iniciar sesión con tu cuenta de Google.</li>
+    <li><strong>Foto de perfil</strong>, únicamente si inicias sesión con Google (se toma directamente de tu cuenta de Google, no la almacenamos en nuestros servidores).</li>
+  </ul>
+
+  <h3>Datos de uso dentro de la app</h3>
+  <ul>
+    <li>Novelas guardadas en tu biblioteca.</li>
+    <li>Progreso de lectura: capítulo actual y posición dentro de cada novela.</li>
+    <li>Capítulos que has desbloqueado.</li>
+    <li>Tu plan actual (gratis o suscripción) y, si corresponde, el idioma de contenido elegido.</li>
+  </ul>
+
+  <h3>Información de pagos (suscripciones)</h3>
+  <p>
+    Las compras de suscripción se procesan a través de <strong>Google Play Billing</strong>.
+    No recibimos ni almacenamos los datos de tu tarjeta o método de pago — eso lo maneja
+    directamente Google, según su propia política de privacidad.
+  </p>
+
+  <h3>Datos técnicos y de publicidad</h3>
+  <p>
+    Usamos <strong>Google AdMob</strong> para mostrar anuncios y <strong>Firebase Analytics</strong>
+    para entender cómo se usa la app. Estos servicios pueden recopilar automáticamente
+    información como el identificador de publicidad de tu dispositivo, modelo de dispositivo,
+    sistema operativo y datos de interacción con los anuncios, con el fin de mostrar anuncios
+    y medir el rendimiento de la app.
+  </p>
+
+  <h2>2. Cómo usamos tu información</h2>
+  <ul>
+    <li>Crear y mantener tu cuenta.</li>
+    <li>Guardar y sincronizar tu progreso de lectura entre sesiones.</li>
+    <li>Mostrar contenido relevante (por ejemplo, en la sección "Continuar leyendo").</li>
+    <li>Mostrar anuncios y procesar suscripciones pagas.</li>
+    <li>Diagnosticar errores y mejorar el funcionamiento de la app.</li>
+  </ul>
+
+  <h2>3. Con quién compartimos información</h2>
+  <p>No vendemos tu información personal. La compartimos únicamente con los proveedores que hacen posible el funcionamiento de la app:</p>
+  <table>
+    <tr><th>Proveedor</th><th>Para qué lo usamos</th></tr>
+    <tr><td>Google Firebase (Authentication, Realtime Database)</td><td>Cuentas de usuario, progreso de lectura, biblioteca</td></tr>
+    <tr><td>Google AdMob</td><td>Mostrar anuncios dentro de la app</td></tr>
+    <tr><td>Google Play Billing</td><td>Procesar pagos de suscripción</td></tr>
+    <tr><td>Firebase Analytics</td><td>Estadísticas de uso de la app</td></tr>
+  </table>
+  <p>Cada uno de estos servicios está sujeto a la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad de Google</a>.</p>
+
+  <h2>4. Almacenamiento y seguridad</h2>
+  <p>
+    Tus datos se almacenan en Firebase Realtime Database, protegidos con reglas de acceso
+    que restringen la información de cada usuario únicamente a su propia cuenta. Aunque
+    tomamos medidas razonables para proteger tu información, ningún sistema de transmisión
+    o almacenamiento es 100% seguro.
+  </p>
+
+  <h2>5. Tus opciones y derechos</h2>
+  <ul>
+    <li>Puedes cerrar sesión en cualquier momento desde la pantalla de Perfil.</li>
+    <li>Puedes eliminar tu cuenta directamente desde la app (ver los pasos abajo) o escribiéndonos al correo de contacto.</li>
+    <li>Puedes desinstalar la app en cualquier momento, lo cual detiene la recopilación de datos de uso desde tu dispositivo.</li>
+  </ul>
+
+  <h3>Cómo eliminar tu cuenta de Fyra</h3>
+  <p>Puedes eliminar tu cuenta y tus datos de <strong>Fyra</strong> (desarrollada por App Factory) en cualquier momento, directamente desde la app:</p>
+  <div class="card">
+    <ol style="margin:0; padding-left:20px;">
+      <li>Abre Fyra e inicia sesión.</li>
+      <li>Ve a la pantalla de <strong>Perfil</strong> (ícono de persona en la barra inferior).</li>
+      <li>Desplázate hasta abajo y toca <strong>"Eliminar cuenta"</strong>.</li>
+      <li>Confirma la eliminación en el mensaje de advertencia.</li>
+    </ol>
+  </div>
+  <p>
+    Al confirmar, tu cuenta y los siguientes datos se eliminan de inmediato y de forma permanente:
+    nombre, correo electrónico, biblioteca guardada, progreso de lectura, capítulos desbloqueados,
+    idioma preferido y estado de suscripción. No conservamos copias de estos datos después de la eliminación.
+  </p>
+  <p>
+    Si no puedes acceder a la app pero quieres solicitar la eliminación de tu cuenta, escríbenos a
+    <a href="mailto:appfactory230889@gmail.com">appfactory230889@gmail.com</a> desde el correo asociado
+    a tu cuenta, y la eliminaremos manualmente en un plazo de hasta 30 días.
+  </p>
+
+  <h2>6. Menores de edad</h2>
+  <p>
+    Fyra no está dirigida a niños. Parte del contenido de la app incluye novelas de romance
+    orientadas a un público adulto o joven-adulto. No recopilamos intencionalmente
+    información de menores de 13 años.
+  </p>
+
+  <h2>7. Cambios a esta política</h2>
+  <p>
+    Podemos actualizar esta política cuando cambien las funciones de la app (por ejemplo,
+    al activar completamente las suscripciones). Publicaremos cualquier cambio en esta
+    misma página con una nueva fecha de "última actualización".
+  </p>
+
+  <h2>8. Contacto</h2>
+  <div class="card">
+    <p style="margin-bottom:0">
+      Si tienes preguntas sobre esta política o sobre tus datos, escríbenos a<br>
+      <a href="mailto:appfactory230889@gmail.com">appfactory230889@gmail.com</a>
+    </p>
+  </div>
+
+  <footer>
+    Fyra es desarrollada por App Factory. Esta política aplica a la aplicación Fyra para Android.
+  </footer>
+</div>
